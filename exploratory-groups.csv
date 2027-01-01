@@ -1,0 +1,5 @@
+previous_duration,restart_gap,with_final_result,pairs
+Under 20 s,Under 40 s,0,9
+Under 20 s,At least 40 s,6,6
+At least 20 s,Under 4 s,0,3
+At least 20 s,At least 4 s,11,11

@@ -1,0 +1,11 @@
+run,from_session,to_session,previous_duration_s,button_delay_s,restart_gap_s,final_result_received
+1,1,2,24.829,5,8.128,true
+1,2,3,11.628,45,46.435,true
+2,1,2,24.238,5,6.313,true
+2,2,3,11.082,45,47.057,true
+3,1,2,24.183,5,7.006,true
+3,2,3,24.793,5,6.459,true
+4,1,2,8.814,45,46.247,true
+4,2,3,24.719,5,5.761,true
+5,1,2,9.143,45,46.030,true
+5,2,3,9.158,45,46.068,true
